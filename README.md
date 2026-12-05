@@ -13,7 +13,7 @@ An English draughts engine in under 4 KB of Python, written for the make.fun bou
 - The 40-ply no-capture draw is scored inside the search.
 - Evaluation: material (man 100, king 140), a trade-down bonus for the side ahead,
   rank-by-rank man weights with a back-row guard, centre control, king edge penalty and mobility.
-- Iterative deepening to a fixed 20,000-node budget a move: no clock, no randomness,
+- Iterative deepening to a fixed node budget a move (45,000 in the middlegame, 15,000 once 10 or fewer pieces are left): no clock, no randomness,
   so a replay plays the same moves.
 
 `main.py` is the source packed with lzma by `makefun compress`.
