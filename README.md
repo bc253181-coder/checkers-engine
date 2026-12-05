@@ -1,8 +1,8 @@
 # Tiny checkers engine
 
 [![make.fun bounty](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/c/tiny-checkers-01-run-20261201)
-[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/bc253181-coder/REPO/rank.svg)](https://make.fun/c/tiny-checkers-01-run-20261201)
-[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/bc253181-coder/REPO/reward.svg)](https://make.fun/c/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/bc253181-coder/checkers-engine/rank.svg)](https://make.fun/c/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/bc253181-coder/checkers-engine/reward.svg)](https://make.fun/c/tiny-checkers-01-run-20261201)
 
 An English draughts engine in under 4 KB of Python, written for the make.fun bounty
 [The strongest checkers engine in 4 KB of Python](https://make.fun/c/tiny-checkers-01-run-20261201).
